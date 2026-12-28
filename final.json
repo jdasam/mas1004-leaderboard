@@ -1,0 +1,1034 @@
+{
+ "updated": "2026-12-28 23:53 KST",
+ "split": "final",
+ "A": [
+  {
+   "nick": "Demogom",
+   "tag": "track-a-4",
+   "submissions": 2,
+   "published_at": "2026-11-10T11:59:03Z",
+   "title": "city bias fixed at the end: 0.5098 validation, +0.011 over the starter",
+   "score": 0.535,
+   "low": 0.531,
+   "high": 0.537,
+   "per_city": {
+    "seoul": 0.5716666666666667,
+    "busan": 0.3016666666666667,
+    "tokyo": 0.5499999999999999,
+    "osaka": 0.5499999999999999,
+    "taipei": 0.7016666666666667
+   },
+   "val": 0.5163666666666668
+  },
+  {
+   "nick": "Samba09",
+   "tag": "track-a-5",
+   "submissions": 2,
+   "published_at": "2026-11-08T10:27:25Z",
+   "title": "Balanced sampling + indoor filtering + no label smoothing",
+   "score": 0.5343333333333334,
+   "low": 0.511,
+   "high": 0.549,
+   "per_city": {
+    "seoul": 0.5566666666666666,
+    "busan": 0.26,
+    "tokyo": 0.5783333333333333,
+    "osaka": 0.555,
+    "taipei": 0.7216666666666667
+   },
+   "val": 0.5077333333333334
+  },
+  {
+   "nick": "stroopwafel123",
+   "tag": "track-a-3",
+   "submissions": 2,
+   "published_at": "2026-11-09T13:47:16Z",
+   "title": "balanced sampling, 51 photos with nothing about the city dropped",
+   "score": 0.5283333333333333,
+   "low": 0.503,
+   "high": 0.55,
+   "per_city": {
+    "seoul": 0.53,
+    "busan": 0.26,
+    "tokyo": 0.61,
+    "osaka": 0.5099999999999999,
+    "taipei": 0.7316666666666668
+   },
+   "val": 0.5037666666666667
+  },
+  {
+   "nick": "jaehakie",
+   "tag": "track-a-2",
+   "submissions": 2,
+   "published_at": "2026-11-08T12:55:49Z",
+   "title": "logit adjustment tau=1",
+   "score": 0.5206666666666667,
+   "low": 0.513,
+   "high": 0.53,
+   "per_city": {
+    "seoul": 0.49666666666666665,
+    "busan": 0.30333333333333334,
+    "tokyo": 0.5916666666666667,
+    "osaka": 0.5233333333333333,
+    "taipei": 0.6883333333333334
+   },
+   "val": 0.5125666666666667
+  },
+  {
+   "nick": "Dotorimuk",
+   "tag": "track-a-4",
+   "submissions": 2,
+   "published_at": "2026-11-10T06:24:20Z",
+   "title": "cities balanced, on top of 1846 dropped photos",
+   "score": 0.5203333333333333,
+   "low": 0.511,
+   "high": 0.526,
+   "per_city": {
+    "seoul": 0.5666666666666667,
+    "busan": 0.24,
+    "tokyo": 0.5783333333333333,
+    "osaka": 0.525,
+    "taipei": 0.6916666666666668
+   },
+   "val": 0.5090666666666667
+  },
+  {
+   "nick": "marajowa",
+   "tag": "track-a-1",
+   "submissions": 1,
+   "published_at": "2026-11-10T08:11:26Z",
+   "title": "starter recipe",
+   "score": 0.516,
+   "low": 0.511,
+   "high": 0.525,
+   "per_city": {
+    "seoul": 0.6416666666666666,
+    "busan": 0.16,
+    "tokyo": 0.7283333333333334,
+    "osaka": 0.40166666666666667,
+    "taipei": 0.6483333333333333
+   },
+   "val": 0.4979333333333333
+  },
+  {
+   "nick": "Kinz",
+   "tag": "track-a-2",
+   "submissions": 1,
+   "published_at": "2026-11-05T13:25:47Z",
+   "title": "balanced",
+   "score": 0.5153333333333333,
+   "low": 0.506,
+   "high": 0.526,
+   "per_city": {
+    "seoul": 0.5066666666666667,
+    "busan": 0.2916666666666667,
+    "tokyo": 0.555,
+    "osaka": 0.5233333333333333,
+    "taipei": 0.7000000000000001
+   },
+   "val": 0.5019
+  },
+  {
+   "nick": "veutetre",
+   "tag": "track-a-2",
+   "submissions": 1,
+   "published_at": "2026-11-10T04:43:54Z",
+   "title": "Equal city sampling",
+   "score": 0.5146666666666667,
+   "low": 0.499,
+   "high": 0.524,
+   "per_city": {
+    "seoul": 0.565,
+    "busan": 0.22333333333333336,
+    "tokyo": 0.5616666666666666,
+    "osaka": 0.5333333333333333,
+    "taipei": 0.69
+   },
+   "val": 0.5049333333333333
+  },
+  {
+   "nick": "NOWHEREMAN",
+   "tag": "track-a-12",
+   "submissions": 3,
+   "published_at": "2026-11-10T12:36:39Z",
+   "title": "s2v",
+   "score": 0.5143333333333334,
+   "low": 0.506,
+   "high": 0.519,
+   "per_city": {
+    "seoul": 0.48666666666666664,
+    "busan": 0.27999999999999997,
+    "tokyo": 0.5616666666666666,
+    "osaka": 0.5466666666666667,
+    "taipei": 0.6966666666666667
+   },
+   "val": 0.5055666666666666
+  },
+  {
+   "nick": "rokafsogang",
+   "tag": "track-a-3",
+   "submissions": 1,
+   "published_at": "2026-11-09T11:58:28Z",
+   "title": "balanced + dropped 115 suspect photos",
+   "score": 0.5136666666666666,
+   "low": 0.497,
+   "high": 0.533,
+   "per_city": {
+    "seoul": 0.525,
+    "busan": 0.25,
+    "tokyo": 0.5916666666666667,
+    "osaka": 0.5083333333333333,
+    "taipei": 0.6933333333333334
+   },
+   "val": 0.5055999999999999
+  },
+  {
+   "nick": "clean23",
+   "tag": "track-a-1",
+   "submissions": 1,
+   "published_at": "2026-11-06T03:32:49Z",
+   "title": "starter recipe, baseline",
+   "score": 0.513,
+   "low": 0.512,
+   "high": 0.514,
+   "per_city": {
+    "seoul": 0.6333333333333333,
+    "busan": 0.15666666666666668,
+    "tokyo": 0.6983333333333333,
+    "osaka": 0.41333333333333333,
+    "taipei": 0.6633333333333334
+   },
+   "val": 0.49713333333333337
+  },
+  {
+   "nick": "cityhunter",
+   "tag": "track-a-4",
+   "submissions": 2,
+   "published_at": "2026-11-04T12:35:31Z",
+   "title": "balanced sampling for the weak cities",
+   "score": 0.512,
+   "low": 0.497,
+   "high": 0.526,
+   "per_city": {
+    "seoul": 0.47500000000000003,
+    "busan": 0.27166666666666667,
+    "tokyo": 0.6033333333333334,
+    "osaka": 0.52,
+    "taipei": 0.69
+   },
+   "val": 0.5023666666666666
+  },
+  {
+   "nick": "yosam",
+   "tag": "track-a-1",
+   "submissions": 1,
+   "published_at": "2026-11-09T04:51:19Z",
+   "title": "starter recipe",
+   "score": 0.5116666666666667,
+   "low": 0.504,
+   "high": 0.516,
+   "per_city": {
+    "seoul": 0.6416666666666667,
+    "busan": 0.14666666666666667,
+    "tokyo": 0.7283333333333334,
+    "osaka": 0.38333333333333336,
+    "taipei": 0.6583333333333333
+   },
+   "val": 0.49900000000000005
+  },
+  {
+   "nick": "SoSleepy",
+   "tag": "track-a-2",
+   "submissions": 1,
+   "published_at": "2026-11-09T18:05:01Z",
+   "title": "Balanced sampling",
+   "score": 0.511,
+   "low": 0.501,
+   "high": 0.526,
+   "per_city": {
+    "seoul": 0.49833333333333335,
+    "busan": 0.27166666666666667,
+    "tokyo": 0.5483333333333333,
+    "osaka": 0.5333333333333333,
+    "taipei": 0.7033333333333333
+   },
+   "val": 0.5022333333333333
+  },
+  {
+   "nick": "sunogi",
+   "tag": "track-a-2",
+   "submissions": 1,
+   "published_at": "2026-11-10T07:11:30Z",
+   "title": "balanced cities + dropped 98 non-street photos",
+   "score": 0.511,
+   "low": 0.5,
+   "high": 0.518,
+   "per_city": {
+    "seoul": 0.49666666666666665,
+    "busan": 0.26,
+    "tokyo": 0.6366666666666667,
+    "osaka": 0.4766666666666666,
+    "taipei": 0.685
+   },
+   "val": 0.4988666666666666
+  },
+  {
+   "nick": "uia99",
+   "tag": "track-a-3",
+   "submissions": 2,
+   "published_at": "2026-11-07T13:50:06Z",
+   "title": "balanced zoom+lr",
+   "score": 0.5096666666666666,
+   "low": 0.502,
+   "high": 0.519,
+   "per_city": {
+    "seoul": 0.49666666666666665,
+    "busan": 0.245,
+    "tokyo": 0.5816666666666667,
+    "osaka": 0.535,
+    "taipei": 0.69
+   },
+   "val": 0.5090666666666667
+  },
+  {
+   "nick": "FamishedRook871",
+   "tag": "track-a-2",
+   "submissions": 1,
+   "published_at": "2026-11-09T15:51:40Z",
+   "title": "balanced sampling",
+   "score": 0.5076666666666667,
+   "low": 0.506,
+   "high": 0.51,
+   "per_city": {
+    "seoul": 0.49,
+    "busan": 0.2783333333333333,
+    "tokyo": 0.555,
+    "osaka": 0.5216666666666666,
+    "taipei": 0.6933333333333334
+   },
+   "val": 0.5033666666666666
+  },
+  {
+   "nick": "\ud5c8\ub2c8\uba38\uc2a4\ud0c0\ub4dc",
+   "tag": "track-a-1",
+   "submissions": 1,
+   "published_at": "2026-11-06T07:18:00Z",
+   "title": "starter recipe",
+   "score": 0.5076666666666667,
+   "low": 0.504,
+   "high": 0.51,
+   "per_city": {
+    "seoul": 0.5833333333333334,
+    "busan": 0.15666666666666665,
+    "tokyo": 0.7183333333333333,
+    "osaka": 0.4283333333333334,
+    "taipei": 0.6516666666666667
+   },
+   "val": 0.49829999999999997
+  },
+  {
+   "nick": "alfzm",
+   "tag": "track-a-3",
+   "submissions": 1,
+   "published_at": "2026-11-04T12:41:31Z",
+   "title": "\uc2e4\ub0b4 \ub77c\ubca8\ub9cc \uc81c\uc678, \uc88c\uc6b0\ubc18\uc804 \uc720\uc9c0, weight decay 0.1",
+   "score": 0.5073333333333333,
+   "low": 0.505,
+   "high": 0.511,
+   "per_city": {
+    "seoul": 0.6033333333333334,
+    "busan": 0.17500000000000002,
+    "tokyo": 0.7200000000000001,
+    "osaka": 0.395,
+    "taipei": 0.6433333333333334
+   },
+   "val": 0.49160000000000004
+  },
+  {
+   "nick": "slowwbluee",
+   "tag": "track-a-3",
+   "submissions": 2,
+   "published_at": "2026-11-07T13:22:47Z",
+   "title": "every city drawn equally often",
+   "score": 0.5073333333333333,
+   "low": 0.502,
+   "high": 0.515,
+   "per_city": {
+    "seoul": 0.52,
+    "busan": 0.24666666666666667,
+    "tokyo": 0.5633333333333334,
+    "osaka": 0.5316666666666667,
+    "taipei": 0.6749999999999999
+   },
+   "val": 0.5053333333333333
+  },
+  {
+   "nick": "Lumi",
+   "tag": "track-a-2",
+   "submissions": 2,
+   "published_at": "2026-11-09T15:15:19Z",
+   "title": "every city drawn equally often",
+   "score": 0.507,
+   "low": 0.501,
+   "high": 0.517,
+   "per_city": {
+    "seoul": 0.49666666666666665,
+    "busan": 0.26,
+    "tokyo": 0.56,
+    "osaka": 0.5233333333333333,
+    "taipei": 0.695
+   },
+   "val": 0.5037
+  },
+  {
+   "nick": "Stroopwafel-Seoul",
+   "tag": "track-a-5",
+   "submissions": 1,
+   "published_at": "2026-11-10T06:55:02Z",
+   "title": "Balanced, no label smoothing, all photos",
+   "score": 0.507,
+   "low": 0.494,
+   "high": 0.519,
+   "per_city": {
+    "seoul": 0.49833333333333335,
+    "busan": 0.285,
+    "tokyo": 0.5566666666666666,
+    "osaka": 0.5283333333333333,
+    "taipei": 0.6666666666666666
+   },
+   "val": 0.5053333333333333
+  },
+  {
+   "nick": "mas714",
+   "tag": "track-a-2",
+   "submissions": 2,
+   "published_at": "2026-11-07T08:54:35Z",
+   "title": "Balanced sampling - best Track A result",
+   "score": 0.5063333333333334,
+   "low": 0.488,
+   "high": 0.527,
+   "per_city": {
+    "seoul": 0.48833333333333334,
+    "busan": 0.2866666666666667,
+    "tokyo": 0.5383333333333333,
+    "osaka": 0.52,
+    "taipei": 0.6983333333333334
+   },
+   "val": 0.5029666666666667
+  },
+  {
+   "nick": "ogmti",
+   "tag": "track-a-2",
+   "submissions": 2,
+   "published_at": "2026-11-10T12:47:41Z",
+   "title": "balanced sampling",
+   "score": 0.506,
+   "low": 0.504,
+   "high": 0.509,
+   "per_city": {
+    "seoul": 0.5099999999999999,
+    "busan": 0.26499999999999996,
+    "tokyo": 0.5800000000000001,
+    "osaka": 0.525,
+    "taipei": 0.65
+   },
+   "val": 0.5019
+  },
+  {
+   "nick": "0rangg",
+   "tag": "track-a-2",
+   "submissions": 2,
+   "published_at": "2026-11-05T01:29:15Z",
+   "title": "balanced sampling",
+   "score": 0.5053333333333333,
+   "low": 0.493,
+   "high": 0.516,
+   "per_city": {
+    "seoul": 0.48,
+    "busan": 0.29333333333333333,
+    "tokyo": 0.5666666666666667,
+    "osaka": 0.5016666666666666,
+    "taipei": 0.685
+   },
+   "val": 0.5083666666666667
+  },
+  {
+   "nick": "haey",
+   "tag": "track-a-2",
+   "submissions": 1,
+   "published_at": "2026-11-10T08:09:27Z",
+   "title": "starter recipe with selection",
+   "score": 0.5036666666666667,
+   "low": 0.499,
+   "high": 0.51,
+   "per_city": {
+    "seoul": 0.6116666666666667,
+    "busan": 0.16833333333333333,
+    "tokyo": 0.7000000000000001,
+    "osaka": 0.39166666666666666,
+    "taipei": 0.6466666666666666
+   },
+   "val": 0.49700000000000005
+  },
+  {
+   "nick": "West Coast Love",
+   "tag": "track-a-2",
+   "submissions": 2,
+   "published_at": "2026-11-10T10:30:06Z",
+   "title": "no horizontal flip",
+   "score": 0.5016666666666666,
+   "low": 0.498,
+   "high": 0.508,
+   "per_city": {
+    "seoul": 0.6166666666666667,
+    "busan": 0.17500000000000002,
+    "tokyo": 0.7083333333333334,
+    "osaka": 0.3833333333333333,
+    "taipei": 0.625
+   },
+   "val": 0.49406666666666665
+  },
+  {
+   "nick": "RomanJacketMan",
+   "tag": "track-a-1",
+   "submissions": 1,
+   "published_at": "2026-11-08T15:53:48Z",
+   "title": "starter recipe",
+   "score": 0.49466666666666664,
+   "low": 0.486,
+   "high": 0.507,
+   "per_city": {
+    "seoul": 0.62,
+    "busan": 0.13,
+    "tokyo": 0.6966666666666667,
+    "osaka": 0.38166666666666665,
+    "taipei": 0.645
+   },
+   "val": 0.49889999999999995
+  },
+  {
+   "nick": "Yang",
+   "tag": "track-a-2",
+   "submissions": 2,
+   "published_at": "2026-11-10T06:10:54Z",
+   "title": "\uc88c\uc6b0\ubc18\uc804",
+   "score": 0.49300000000000005,
+   "low": 0.478,
+   "high": 0.508,
+   "per_city": {
+    "seoul": 0.56,
+    "busan": 0.15166666666666667,
+    "tokyo": 0.7033333333333333,
+    "osaka": 0.4033333333333333,
+    "taipei": 0.6466666666666666
+   },
+   "val": 0.4909666666666667
+  }
+ ],
+ "B": [
+  {
+   "nick": "NOWHEREMAN",
+   "tag": "track-b-4",
+   "submissions": 3,
+   "published_at": "2026-11-09T14:23:44Z",
+   "title": "drive-dotonbori",
+   "score": 0.657,
+   "per_city": {
+    "seoul": 0.49,
+    "busan": 0.685,
+    "tokyo": 0.5,
+    "osaka": 0.735,
+    "taipei": 0.875
+   },
+   "gmacs": 0.853,
+   "parameters": 4196243,
+   "image_size": 448
+  },
+  {
+   "nick": "Yang",
+   "tag": "track-b-2",
+   "submissions": 2,
+   "published_at": "2026-11-10T06:44:42Z",
+   "title": "\uc9c1\uc811 \ubaa8\uc740 \uc0ac\uc9c4",
+   "score": 0.621,
+   "per_city": {
+    "seoul": 0.73,
+    "busan": 0.315,
+    "tokyo": 0.615,
+    "osaka": 0.62,
+    "taipei": 0.825
+   },
+   "gmacs": 1.96,
+   "parameters": 10660275,
+   "image_size": 320
+  },
+  {
+   "nick": "Stroopwafel-Seoul",
+   "tag": "track-b-3",
+   "submissions": 2,
+   "published_at": "2026-11-10T02:16:43Z",
+   "title": "MobileNetV3 512 8 epochs balanced",
+   "score": 0.599,
+   "per_city": {
+    "seoul": 0.645,
+    "busan": 0.23,
+    "tokyo": 0.82,
+    "osaka": 0.53,
+    "taipei": 0.77
+   },
+   "gmacs": 1.113,
+   "parameters": 4196243,
+   "image_size": 512
+  },
+  {
+   "nick": "SoSleepy",
+   "tag": "track-b-3",
+   "submissions": 3,
+   "published_at": "2026-11-10T12:00:46Z",
+   "title": "MobileNetV3-Large at 448, balanced sampling",
+   "score": 0.592,
+   "per_city": {
+    "seoul": 0.59,
+    "busan": 0.285,
+    "tokyo": 0.79,
+    "osaka": 0.52,
+    "taipei": 0.775
+   },
+   "gmacs": 0.853,
+   "parameters": 4196243,
+   "image_size": 448
+  },
+  {
+   "nick": "Samba09",
+   "tag": "track-b-5",
+   "submissions": 5,
+   "published_at": "2026-11-09T13:51:49Z",
+   "title": "MobileNetV3-Large 448px + balanced sampling",
+   "score": 0.588,
+   "per_city": {
+    "seoul": 0.67,
+    "busan": 0.225,
+    "tokyo": 0.715,
+    "osaka": 0.59,
+    "taipei": 0.74
+   },
+   "gmacs": 0.853,
+   "parameters": 4196243,
+   "image_size": 448
+  },
+  {
+   "nick": "cityhunter",
+   "tag": "track-b-3",
+   "submissions": 3,
+   "published_at": "2026-11-03T13:55:25Z",
+   "title": "mobilenet_v3_large at 320, 10 epochs",
+   "score": 0.573,
+   "per_city": {
+    "seoul": 0.715,
+    "busan": 0.155,
+    "tokyo": 0.73,
+    "osaka": 0.51,
+    "taipei": 0.755
+   },
+   "gmacs": 0.437,
+   "parameters": 4196243,
+   "image_size": 320
+  },
+  {
+   "nick": "rokafsogang",
+   "tag": "track-b-2",
+   "submissions": 1,
+   "published_at": "2026-11-09T14:37:38Z",
+   "title": "MobileNetV3-Large 384, 6 epochs, balanced",
+   "score": 0.568,
+   "per_city": {
+    "seoul": 0.62,
+    "busan": 0.22,
+    "tokyo": 0.67,
+    "osaka": 0.585,
+    "taipei": 0.745
+   },
+   "gmacs": 0.627,
+   "parameters": 4196243,
+   "image_size": 384
+  },
+  {
+   "nick": "slowwbluee",
+   "tag": "track-b-2",
+   "submissions": 1,
+   "published_at": "2026-11-08T04:26:59Z",
+   "title": "mobilenet v3 at 320, 6 epochs, cities balanced",
+   "score": 0.563,
+   "per_city": {
+    "seoul": 0.6,
+    "busan": 0.225,
+    "tokyo": 0.63,
+    "osaka": 0.605,
+    "taipei": 0.755
+   },
+   "gmacs": 0.437,
+   "parameters": 4196243,
+   "image_size": 320
+  },
+  {
+   "nick": "Kinz",
+   "tag": "track-b-3",
+   "submissions": 1,
+   "published_at": "2026-11-06T11:59:43Z",
+   "title": "MobileNetV3 at 448, balanced",
+   "score": 0.559,
+   "per_city": {
+    "seoul": 0.555,
+    "busan": 0.275,
+    "tokyo": 0.73,
+    "osaka": 0.54,
+    "taipei": 0.695
+   },
+   "gmacs": 0.853,
+   "parameters": 4196243,
+   "image_size": 448
+  },
+  {
+   "nick": "West Coast Love",
+   "tag": "track-b-1",
+   "submissions": 1,
+   "published_at": "2026-11-10T10:30:11Z",
+   "title": "MobileNetV3-L 320, balanced cities",
+   "score": 0.559,
+   "per_city": {
+    "seoul": 0.665,
+    "busan": 0.145,
+    "tokyo": 0.555,
+    "osaka": 0.65,
+    "taipei": 0.78
+   },
+   "gmacs": 0.437,
+   "parameters": 4196243,
+   "image_size": 320
+  },
+  {
+   "nick": "Dotorimuk",
+   "tag": "track-b-3",
+   "submissions": 3,
+   "published_at": "2026-11-10T01:48:45Z",
+   "title": "MobileNetV3-Large at 320, cities balanced",
+   "score": 0.556,
+   "per_city": {
+    "seoul": 0.61,
+    "busan": 0.235,
+    "tokyo": 0.535,
+    "osaka": 0.615,
+    "taipei": 0.785
+   },
+   "gmacs": 0.437,
+   "parameters": 4196243,
+   "image_size": 320
+  },
+  {
+   "nick": "sunogi",
+   "tag": "track-b-2",
+   "submissions": 1,
+   "published_at": "2026-11-10T06:03:33Z",
+   "title": "MobileNetV3-Large at 320, balanced, 6 epochs",
+   "score": 0.553,
+   "per_city": {
+    "seoul": 0.57,
+    "busan": 0.2,
+    "tokyo": 0.665,
+    "osaka": 0.55,
+    "taipei": 0.78
+   },
+   "gmacs": 0.437,
+   "parameters": 4196243,
+   "image_size": 320
+  },
+  {
+   "nick": "veutetre",
+   "tag": "track-b-1",
+   "submissions": 1,
+   "published_at": "2026-11-10T04:43:59Z",
+   "title": "track b minor",
+   "score": 0.548,
+   "per_city": {
+    "seoul": 0.62,
+    "busan": 0.135,
+    "tokyo": 0.63,
+    "osaka": 0.59,
+    "taipei": 0.765
+   },
+   "gmacs": 0.437,
+   "parameters": 4196243,
+   "image_size": 320
+  },
+  {
+   "nick": "0rangg",
+   "tag": "track-b-5",
+   "submissions": 5,
+   "published_at": "2026-11-10T08:29:26Z",
+   "title": "final",
+   "score": 0.543,
+   "per_city": {
+    "seoul": 0.58,
+    "busan": 0.245,
+    "tokyo": 0.7,
+    "osaka": 0.47,
+    "taipei": 0.72
+   },
+   "gmacs": 0.627,
+   "parameters": 4196243,
+   "image_size": 384
+  },
+  {
+   "nick": "FamishedRook871",
+   "tag": "track-b-1",
+   "submissions": 1,
+   "published_at": "2026-11-09T16:41:39Z",
+   "title": "Balanced ResNet18 Track B submission",
+   "score": 0.539,
+   "per_city": {
+    "seoul": 0.54,
+    "busan": 0.275,
+    "tokyo": 0.57,
+    "osaka": 0.57,
+    "taipei": 0.74
+   },
+   "gmacs": 1.814,
+   "parameters": 11174283,
+   "image_size": 224
+  },
+  {
+   "nick": "Lumi",
+   "tag": "track-b-4",
+   "submissions": 4,
+   "published_at": "2026-11-10T09:49:39Z",
+   "title": "MobileNetV3-Large at 512 (same as track-b-2)",
+   "score": 0.537,
+   "per_city": {
+    "seoul": 0.735,
+    "busan": 0.16,
+    "tokyo": 0.89,
+    "osaka": 0.32,
+    "taipei": 0.58
+   },
+   "gmacs": 1.113,
+   "parameters": 4196243,
+   "image_size": 512
+  },
+  {
+   "nick": "jaehakie",
+   "tag": "track-b-1",
+   "submissions": 1,
+   "published_at": "2026-11-09T13:49:56Z",
+   "title": "EfficientNet-B3 300px progressive transfer",
+   "score": 0.515,
+   "per_city": {
+    "seoul": 0.37,
+    "busan": 0.27,
+    "tokyo": 0.51,
+    "osaka": 0.635,
+    "taipei": 0.79
+   },
+   "gmacs": 1.826,
+   "parameters": 10660275,
+   "image_size": 300
+  },
+  {
+   "nick": "mas714",
+   "tag": "track-b-2",
+   "submissions": 2,
+   "published_at": "2026-11-09T06:18:53Z",
+   "title": "Track B - Second Model (Balanced, 6 Epochs)",
+   "score": 0.515,
+   "per_city": {
+    "seoul": 0.495,
+    "busan": 0.245,
+    "tokyo": 0.545,
+    "osaka": 0.555,
+    "taipei": 0.735
+   },
+   "gmacs": 1.814,
+   "parameters": 11174283,
+   "image_size": 224
+  },
+  {
+   "nick": "uia99",
+   "tag": "track-b-3",
+   "submissions": 3,
+   "published_at": "2026-11-09T11:49:39Z",
+   "title": "Track B Balanced 6 epochs",
+   "score": 0.512,
+   "per_city": {
+    "seoul": 0.47,
+    "busan": 0.29,
+    "tokyo": 0.63,
+    "osaka": 0.535,
+    "taipei": 0.635
+   },
+   "gmacs": 1.814,
+   "parameters": 11174283,
+   "image_size": 224
+  },
+  {
+   "nick": "RomanJacketMan",
+   "tag": "track-b-2",
+   "submissions": 1,
+   "published_at": "2026-11-10T06:20:19Z",
+   "title": "starter model, 8 epochs",
+   "score": 0.509,
+   "per_city": {
+    "seoul": 0.61,
+    "busan": 0.16,
+    "tokyo": 0.72,
+    "osaka": 0.405,
+    "taipei": 0.65
+   },
+   "gmacs": 1.814,
+   "parameters": 11174283,
+   "image_size": 224
+  },
+  {
+   "nick": "yosam",
+   "tag": "track-b-1",
+   "submissions": 1,
+   "published_at": "2026-11-09T04:51:31Z",
+   "title": "starter model",
+   "score": 0.506,
+   "per_city": {
+    "seoul": 0.62,
+    "busan": 0.135,
+    "tokyo": 0.7,
+    "osaka": 0.38,
+    "taipei": 0.695
+   },
+   "gmacs": 1.814,
+   "parameters": 11174283,
+   "image_size": 224
+  },
+  {
+   "nick": "haey",
+   "tag": "track-b-1",
+   "submissions": 1,
+   "published_at": "2026-11-10T06:19:44Z",
+   "title": "starter model",
+   "score": 0.503,
+   "per_city": {
+    "seoul": 0.625,
+    "busan": 0.145,
+    "tokyo": 0.67,
+    "osaka": 0.38,
+    "taipei": 0.695
+   },
+   "gmacs": 1.814,
+   "parameters": 11174283,
+   "image_size": 224
+  },
+  {
+   "nick": "Demogom",
+   "tag": "track-b-1",
+   "submissions": 1,
+   "published_at": "2026-11-08T19:11:24Z",
+   "title": "train_b.py as given",
+   "score": 0.502,
+   "per_city": {
+    "seoul": 0.625,
+    "busan": 0.145,
+    "tokyo": 0.755,
+    "osaka": 0.345,
+    "taipei": 0.64
+   },
+   "gmacs": 1.814,
+   "parameters": 11174283,
+   "image_size": 224
+  },
+  {
+   "nick": "stroopwafel123",
+   "tag": "track-b-1",
+   "submissions": 1,
+   "published_at": "2026-11-09T06:35:11Z",
+   "title": "ResNet18 224, 4 epochs, every city drawn equally often",
+   "score": 0.502,
+   "per_city": {
+    "seoul": 0.475,
+    "busan": 0.27,
+    "tokyo": 0.575,
+    "osaka": 0.53,
+    "taipei": 0.66
+   },
+   "gmacs": 1.814,
+   "parameters": 11174283,
+   "image_size": 224
+  },
+  {
+   "nick": "clean23",
+   "tag": "track-b-2",
+   "submissions": 1,
+   "published_at": "2026-11-08T03:53:06Z",
+   "title": "ResNet18 224, balanced sampling",
+   "score": 0.498,
+   "per_city": {
+    "seoul": 0.51,
+    "busan": 0.245,
+    "tokyo": 0.495,
+    "osaka": 0.555,
+    "taipei": 0.685
+   },
+   "gmacs": 1.814,
+   "parameters": 11174283,
+   "image_size": 224
+  },
+  {
+   "nick": "\ud5c8\ub2c8\uba38\uc2a4\ud0c0\ub4dc",
+   "tag": "track-b-1",
+   "submissions": 1,
+   "published_at": "2026-11-09T06:49:47Z",
+   "title": "Track B starter baseline",
+   "score": 0.49,
+   "per_city": {
+    "seoul": 0.53,
+    "busan": 0.195,
+    "tokyo": 0.705,
+    "osaka": 0.385,
+    "taipei": 0.635
+   },
+   "gmacs": 1.814,
+   "parameters": 11174283,
+   "image_size": 224
+  },
+  {
+   "nick": "alfzm",
+   "tag": "track-b-1",
+   "submissions": 1,
+   "published_at": "2026-11-09T14:34:32Z",
+   "title": "starter model",
+   "score": 0.486,
+   "per_city": {
+    "seoul": 0.635,
+    "busan": 0.105,
+    "tokyo": 0.73,
+    "osaka": 0.365,
+    "taipei": 0.595
+   },
+   "gmacs": 1.814,
+   "parameters": 11174283,
+   "image_size": 224
+  },
+  {
+   "nick": "ogmti",
+   "tag": "track-b-1",
+   "submissions": 1,
+   "published_at": "2026-11-10T04:54:36Z",
+   "title": "starter model",
+   "score": 0.482,
+   "per_city": {
+    "seoul": 0.54,
+    "busan": 0.15,
+    "tokyo": 0.745,
+    "osaka": 0.34,
+    "taipei": 0.635
+   },
+   "gmacs": 1.814,
+   "parameters": 11174283,
+   "image_size": 224
+  }
+ ]
+}
